@@ -1,0 +1,2 @@
+S:\Personal projects\Unity Projects\Merge-2 Hospital\Hospital-Doctor-Merge\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+S:\Personal projects\Unity Projects\Merge-2 Hospital\Hospital-Doctor-Merge\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
